@@ -92,6 +92,7 @@ With the recent success of Large Language Models (LLMs) in Natural Language Unde
 |Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models | [arXiv](https://arxiv.org/abs/2310.04406) | [GitHub](https://github.com/lapisrocks/LanguageAgentTreeSearch) | ICML | 06 Oct 2023 | |
 |Building Cooperative Embodied Agents Modularly with Large Language Models| [arXiv](https://arxiv.org/abs/2307.02485)| [GitHub](https://github.com/UMass-Foundation-Model/Co-LLM-Agents) | ICLR | 05 Jul 2023 | [project page](https://vis-www.cs.umass.edu/Co-LLM-Agents/)|
 |True Knowledge Comes from Practice: Aligning LLMs with Embodied Environments via Reinforcement Learning| [arxiv](https://arxiv.org/pdf/2401.14151) | [GitHub](https://github.com/WeihaoTan/TWOSOME) | ICLR | 25 Jan 2024 | |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - |
 
 ## Acknowledgement
 
